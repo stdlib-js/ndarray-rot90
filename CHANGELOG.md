@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-20)
+## Unreleased (2026-11-28)
 
 <section class="features">
 
@@ -32,6 +32,7 @@
 
 <details>
 
+-   [`307a541`](https://github.com/stdlib-js/stdlib/commit/307a54178d580d14a71c512b940f8009702a970a) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/rot90` [(#16947)](https://github.com/stdlib-js/stdlib/pull/16947) _(by Anshu Raj Bisoyi)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`65f9d6f`](https://github.com/stdlib-js/stdlib/commit/65f9d6fd963809f82e54cdfd06ed15e15b51525e) - **refactor:** align `ndarray/*` errors and remove `namespace` self-ref [(#12102)](https://github.com/stdlib-js/stdlib/pull/12102) _(by Philipp Burckhardt)_
 -   [`7c667ac`](https://github.com/stdlib-js/stdlib/commit/7c667ac5c40f8e10bca18a6f07e8653370ce11d8) - **test:** resolve failing test _(by Athan Reines)_
@@ -48,8 +49,9 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Anshu Raj Bisoyi
 -   Athan Reines
 -   Muhammad Haris
 -   Philipp Burckhardt
